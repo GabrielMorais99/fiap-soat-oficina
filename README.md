@@ -197,5 +197,6 @@ Em Bash, configure a mesma variável com `export OFICINA_TESTE_POSTGRES='…'`. 
 - [Infraestrutura com Terraform](infra/README.md)
 - [Documentação DDD](docs/ddd/README.md)
 - [Evidências](docs/evidencias/README.md)
-- [Roteiro de apresentação](docs/roteiro-video.md)
+- [Roteiro do vídeo da Fase 2](docs/roteiro-video-fase-2.md)
+- [Roteiro de apresentação da Fase 1](docs/roteiro-video.md)
 - Vídeo da entrega: inserir o link público após a gravação.
